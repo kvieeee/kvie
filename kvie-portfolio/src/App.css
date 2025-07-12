@@ -1,0 +1,859 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #2f4156;
+  color: #ffffff;
+  font-family: "Libre Baskerville", monospace;
+  line-height: 1.6;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1,
+h2 {
+  font-family: "beachday", monospace;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+h3 {
+  font-family: "Libre Baskerville", monospace;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+/* ================================
+   App Container Layout
+   ================================ */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6rem;
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+section {
+  width: 100%;
+  padding-bottom: 4rem;
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+/* ================================
+   Kvie Styling
+   ================================ */
+.kvie {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.kvie-logo {
+  padding-top: 9rem;
+}
+
+.kvie-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.kvie-profile {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.kvie-text {
+  max-width: 500px;
+  font-size: 1rem;
+  font-family: "Cexsons", monospace;
+}
+/* ================================
+   About Styling
+   ================================ */
+   .about-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .center-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .kvie-profile {
+    margin-top: 10rem;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  .about-text h1 {
+    font-size: 3rem;
+    margin-top: 1rem;
+    color: #ffffff;
+  }
+  
+  .about-text p {
+    font-size: 0.9rem;
+    color: #ffffff;
+    margin-top: 0.5rem;
+    font-family: "Libre Baskerville", "regular";
+    font-size: 1rem;
+  }
+  
+  .connect-container {
+    text-align: center;
+    color: #ffffff;
+    margin-top: 1rem; 
+  }
+  
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 2rem;
+  }
+  
+  .social-icons a {
+    transition: color 0.3s;
+    color: #ffffff;
+  }
+  
+  .social-icons a:hover {
+    color: #ffffff;
+  }
+  
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    width: 100%;
+  }
+  
+  .about-grid section {
+    background: transparent;
+    padding: 1rem;
+    text-align: left;
+  }
+  
+  /* Entry Styling */
+  .entry {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #3c556e40;
+  }
+  
+  .entry:last-child {
+    border-bottom: none;
+  }
+  
+  .entry h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+  }
+  
+  .entry-org {
+    margin: 0.1rem 0 0.1rem;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #c8d6e5;
+  }
+  
+  .entry-date {
+    font-size: 0.8rem;
+    color: #a2b1c5;
+    font-style: italic;
+    margin: 0;
+  }
+  
+  /* Section Headings */
+  .experience h1,
+  .education h1,
+  .achievement h1 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 0.25rem;
+    color: #ede9ea;
+    font-family: "Fira Code", monospace;
+  }
+  
+  /* Responsive */
+  @media (max-width: 900px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  
+  
+
+/* ================================
+   Things I built Styling
+   ================================ */
+.things {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+}
+
+.things-logo {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  margin-left: 3rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-auto-rows: 1fr; /* Let each card grow freely */
+  gap: 4rem;
+  margin-top: 2rem;
+  justify-items: center;
+  align-items: start; /* <- important for individual height! */
+}
+
+
+.card {
+  background-color: #ffffff10;
+  border-radius: 16px;
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  width: 100%;
+  max-width: 300px;
+}
+
+.card-expanded {
+  max-width: 300px;
+  background-color: #ffffff18;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #ffffff18;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 0.75rem;
+}
+
+.card h3 {
+  margin: 0.5rem 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+  height: 3rem; /* or adjust as needed */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.card p {
+  font-size: 0.95rem;
+  color: #dcdcdc;
+  margin-top: 0.5rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* ================================
+   Soshi Corner Styling
+   ================================ */
+
+   .soshi-corner {
+    display: flex;
+    gap: 2rem; /* Space between the music gallery and inspiration section */
+    justify-content: center; /* Center the two main columns */
+    align-items: flex-start; /* IMPORTANT: Aligns children (music-wrapper, inspiration-wrapper) to their top edges */
+    margin-top: 3rem; /* Overall top margin for the Soshi Corner section */
+    flex-wrap: wrap; /* Allows wrapping on smaller screens for responsiveness */
+    width: 100%; /* Ensure it takes full width to center children properly */
+  }
+  
+  .music-gallery {
+    width: 100%;
+  }
+  
+  .music-gallery h1 {
+      margin-top: 0;
+      margin-bottom: 1.5rem; /* Space below the heading */
+      text-align: center;
+  }
+  
+  /* If you have a specific class for the grid inside MusicGallery */
+  .spotify-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* Or repeat(auto-fit, minmax(250px, 1fr)) for responsive cards */
+      gap: 1.5rem;
+      margin-top: 1.5rem; /* This can be controlled by the h2 margin-bottom */
+  }
+  
+  
+  .inspiration-wrapper {
+    display: flex;
+    flex-direction: column; /* Stack the jar and button vertically */
+    align-items: center; /* Center jar and button horizontally within this wrapper */
+    gap: 1rem; /* Space between the inspiration jar and the button */
+    max-width: 350px; /* Limit the overall width of the inspiration section */
+  
+    /* IMPORTANT: This padding-top is the key for vertical alignment */
+    /* You will need to fine-tune this value.
+       Start with ~50px, then use your browser's developer tools
+       to adjust it pixel by pixel until "New Sparkle! ✨" or the jar's top
+       aligns nicely with "🎵 Things I Listen To". */
+    padding-top: 50px; /* Example value. Adjust to match the music gallery's heading line */
+  }
+  .inspiration-jar {
+    position: relative;
+    background: #fff0f6; /* soft pastel pink */
+    color: #2f4156;
+    padding: 2rem 2.5rem;
+    border-radius: 24px;
+    font-style: italic;
+    font-size: 1.1rem;
+    text-align: center;
+    max-width: 320px;
+    margin: 0 auto;
+    font-family: "Fira Code", monospace;
+    line-height: 1.5;
+    box-shadow:
+      0 4px 8px rgba(255, 182, 193, 0.3),
+      0 0 0 6px #ffc1cc; /* layered glow/border */
+    border: 2px solid #ff9ab8; /* bright pink border */
+    transition: transform 0.3s ease;
+    cursor: default;
+  }
+  
+  /* Cute shadow bubble/puff shapes - using :before and :after */
+  .inspiration-jar::before,
+  .inspiration-jar::after {
+    content: "";
+    position: absolute;
+    background: #ffd9e8;
+    border-radius: 50%;
+    opacity: 0.7;
+    filter: blur(8px);
+    z-index: -1;
+  }
+  
+  .inspiration-jar::before {
+    width: 60px;
+    height: 60px;
+    top: -20px;
+    left: -20px;
+  }
+  
+  .inspiration-jar::after {
+    width: 80px;
+    height: 80px;
+    bottom: -30px;
+    right: -25px;
+  }
+  
+  /* Quote paragraph styling */
+  .inspiration-jar p {
+    margin: 0;
+    padding: 0;
+    position: relative;
+    z-index: 1;
+  }
+  
+  /* Author styling */
+  .inspiration-author {
+    margin-top: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #d44c72; /* darker pink */
+    position: relative;
+    z-index: 1;
+  }
+  
+  /* Hover effect for a subtle scale */
+  .inspiration-jar:hover {
+    transform: scale(1.03);
+    box-shadow:
+      0 6px 15px rgba(232, 99, 119, 0.4),
+      0 0 0 8px #ff8aa7;
+  }
+  
+  
+  
+  /* ================================
+     Button Styling
+     ================================ */
+     .button {
+      background-color: #e9a5ba;       /* pastel pink */
+      color: #312b2b;                    /* white text */
+      font-family: "Fira Code", monospace;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.75rem 2rem;          /* wider padding for pill shape */
+      border: none;
+      border-radius: 50px;            /* pill shape */
+      box-shadow: 0 4px 8px rgba(255, 154, 184, 0.5);
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+      user-select: none;
+      letter-spacing: 0.05em;
+      outline-offset: 3px;
+      outline-color: transparent;
+    }
+    
+    .button:hover,
+    .button:focus {
+      background-color: #f199af;      /* slightly darker pink */
+      transform: scale(1.05);
+    }
+    
+    .button:active {
+      transform: scale(0.95);
+    }
+    
+    .button:disabled {
+      background-color: #ffb9c6;
+      box-shadow: none;
+      cursor: not-allowed;
+      color: #eee;
+    }
+    
+.footer-section{
+  margin-top: 8rem;
+  margin-bottom: 5rem;
+  font-family: "Fira Code", monospace;
+}
+
+/* ================================ 
+   Mobile Responsive Styles
+   ================================ */
+
+/* Large Mobile / Small Tablet */
+@media (max-width: 768px) {
+  /* App Container */
+  .app-container {
+    gap: 4rem;
+    padding: 2rem 1rem;
+  }
+
+  /* Typography adjustments */
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  /* Fix text overflow for all sections */
+  p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  /* Kvie Section */
+  .kvie-logo {
+    padding-top: 4rem;
+  }
+
+  .kvie-info {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .kvie-profile {
+    width: 150px;
+    height: 150px;
+  }
+
+  .kvie-text {
+    max-width: 100%;
+    font-size: 0.95rem;
+  }
+
+  /* About Section */
+  .about-container {
+    padding: 2rem 1rem;
+  }
+
+  .about-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .social-icons {
+    font-size: 1.8rem;
+    gap: 1rem;
+  }
+
+  /* About section images - make them smaller on mobile */
+  .about-grid .things-logo {
+    width: 100px;
+    height: 100px;
+    margin-left: 0;
+    margin-bottom: 1rem;
+  }
+
+  /* Fix About section text overflow */
+  .entry {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .entry h3 {
+    line-height: 1.3;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+
+  .entry-org,
+  .entry-date {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  /* Things Section */
+  .things-logo {
+    width: 150px;
+    height: 150px;
+    margin-left: 0;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .card {
+    padding: 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    overflow: visible !important; /* Override overflow hidden */
+    height: auto;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+    height: auto !important; /* Override fixed height */
+    white-space: normal !important; /* Override nowrap */
+    overflow: visible !important; /* Override overflow hidden */
+    text-overflow: unset !important; /* Remove ellipsis */
+    line-height: 1.3;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .card p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+  }
+
+  /* Things section description */
+  .things p {
+    max-width: 100%;
+    padding: 0 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.5;
+  }
+
+  /* Soshi Corner */
+  .soshi-corner {
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .music-wrapper {
+    width: 100%;
+  }
+
+  .music-gallery h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .spotify-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .inspiration-wrapper {
+    padding-top: 0;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .inspiration-jar {
+    padding: 1.5rem 2rem;
+    max-width: 100%;
+    font-size: 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+  }
+
+  .inspiration-jar p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    margin: 0;
+  }
+
+  .inspiration-author {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  /* Button */
+  .button {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  /* App Container */
+  .app-container {
+    gap: 3rem;
+    padding: 1rem 0.75rem;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  /* Kvie Section */
+  .kvie-logo {
+    padding-top: 2rem;
+  }
+
+  .kvie-profile {
+    width: 120px;
+    height: 120px;
+  }
+
+  .kvie-text {
+    font-size: 0.9rem;
+    padding: 0 0.5rem;
+  }
+
+  /* About Section */
+  .about-container {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .about-text h1 {
+    font-size: 2rem;
+  }
+
+  .about-text p {
+    font-size: 0.9rem;
+    padding: 0 0.5rem;
+  }
+
+  .social-icons {
+    font-size: 1.5rem;
+    gap: 0.8rem;
+  }
+
+  /* About section images - even smaller on small mobile */
+  .about-grid .things-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  /* Things Section */
+  .things-logo {
+    width: 120px;
+    height: 120px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .card {
+    padding: 0.8rem;
+    overflow: visible !important;
+    height: auto;
+  }
+
+  .card h3 {
+    font-size: 0.95rem;
+    height: auto !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    line-height: 1.3;
+  }
+
+  .card p {
+    font-size: 0.85rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+  }
+
+  /* Things section description for small mobile */
+  .things p {
+    font-size: 0.9rem;
+    padding: 0 0.5rem;
+    line-height: 1.4;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  /* Soshi Corner */
+  .music-gallery h1 {
+    font-size: 1.3rem;
+  }
+
+  .spotify-grid {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .inspiration-jar {
+    padding: 1.2rem 1.5rem;
+    font-size: 0.9rem;
+    border-radius: 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+  }
+
+  .inspiration-jar p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .inspiration-jar::before {
+    width: 40px;
+    height: 40px;
+  }
+
+  .inspiration-jar::after {
+    width: 50px;
+    height: 50px;
+  }
+
+  /* About Grid Entries */
+  .entry h3 {
+    font-size: 0.95rem;
+  }
+
+  .entry-org {
+    font-size: 0.85rem;
+  }
+
+  .entry-date {
+    font-size: 0.75rem;
+  }
+
+  .experience h1,
+  .education h1,
+  .achievement h1 {
+    font-size: 1.2rem;
+  }
+
+  /* Button */
+  .button {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  /* Footer */
+  .footer-section {
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 360px) {
+  .app-container {
+    padding: 0.5rem;
+  }
+
+  .kvie-text {
+    font-size: 0.85rem;
+  }
+
+  .about-text p {
+    font-size: 0.85rem;
+  }
+
+  .inspiration-jar {
+    padding: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .card {
+    padding: 0.6rem;
+    overflow: visible !important;
+    height: auto;
+  }
+
+  .card h3 {
+    height: auto !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    line-height: 1.3;
+  }
+
+  .social-icons {
+    font-size: 1.3rem;
+  }
+}
+  
