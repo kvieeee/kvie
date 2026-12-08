@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 const projects = [
   {
     title: "PocketPop",
-    image: "side-projects/pocketpop-trip.png",
+    image: "side-projects/pocketpop-welcome.png",
     link: "https://kvieeee.github.io/PocketPop/",
     description:
       "I was getting bored of Notion, so I made PocketPop. It holds every flight, hotel and place for my upcoming trips and shows me how much I'm spending.",
