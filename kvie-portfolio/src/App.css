@@ -915,7 +915,9 @@ section, h1[id] { scroll-margin-top: 4rem; }
   width: max-content;
   animation: photo-scroll 120s linear infinite;
 }
-.photo-track:hover { animation-play-state: paused; }
+@media (hover: hover) {
+  .photo-track:hover { animation-play-state: paused; }
+}
 .photo-track img {
   height: 240px;
   width: auto;
@@ -1002,3 +1004,6 @@ section, h1[id] { scroll-margin-top: 4rem; }
 .about-grid section { box-sizing: border-box; min-width: 0; }
 .about-grid .things-logo { display: block; margin-left: auto; margin-right: auto; }
 .about-container { box-sizing: border-box; }
+
+/* Nav "About" link: land with the profile photo just under the nav bar */
+#about { scroll-margin-top: -10rem; }
