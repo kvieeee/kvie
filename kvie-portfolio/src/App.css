@@ -857,3 +857,16 @@ section:last-of-type {
   }
 }
   
+/* Editorial serif for the "Built from..." section headings */
+h1.built-heading {
+  font-family: "Instrument Serif", "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1;
+}
+
+/* Keep the face centred in the circular profile crop */
+.kvie-profile {
+  object-position: center 100%;
+}

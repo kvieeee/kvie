@@ -13,10 +13,10 @@ export const About = () => {
       <div className="about-container">
         {/* Top Centered Section */}
         <div className="center-section">
-          <img src="kvie-profile4.jpg" alt="Kvie" className="kvie-profile" />
+          <img src="kvie-profile6.jpg" alt="Kvie" className="kvie-profile" />
           <section className="about-text">
             <h1>KVIE NGUYEN</h1>
-            <p>I build, break, and learn — usually in that order.</p>
+            <p>I build, break, and learn - usually in that order.</p>
             <div className="connect-container">
               <div className="social-icons">
                 <a href="https://www.linkedin.com/in/kvie-nguyen-gra112023/" target="_blank" rel="noreferrer"><FaLinkedin /></a>
@@ -33,9 +33,14 @@ export const About = () => {
             {/* <h1>Experience</h1> */}
             <img src="experience1.png" alt="Experience" className="things-logo" />
             <div className="entry">
+              <h3 className="entry-title">Intermediate Software Engineer</h3>
+              <p className="entry-org">Xero Accounting Software, Wellington (HQ)</p>
+              <p className="entry-date">Jul 2026 – Present</p>
+            </div>
+            <div className="entry">
               <h3 className="entry-title">Associate Software Engineer</h3>
               <p className="entry-org">Xero Accounting Software, Wellington (HQ)</p>
-              <p className="entry-date">Feb 2025 – Present</p>
+              <p className="entry-date">Feb 2025 – Jul 2026</p>
             </div>
             <div className="entry">
               <h3 className="entry-title">Graduate Software Engineer</h3>
