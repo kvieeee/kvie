@@ -1,11 +1,12 @@
-// Photos live in public/photo-strip/ (photo-01.jpg ... photo-24.jpg).
-// The strip starts at photo 10, then wraps round to photos 1-9.
+// Photos live in public/photo-strip/ (photo-02.jpg ... photo-30.jpg; photo-01 was removed).
+// The strip starts at photo 10, runs to the end, then wraps round to photos 2-9.
 const START_AT = 10;
-const COUNT = 24;
-const photos = Array.from({ length: COUNT }, (_, i) => {
-  const n = ((START_AT - 1 + i) % COUNT) + 1;
-  return { src: `photo-strip/photo-${String(n).padStart(2, "0")}.jpg`, alt: `Photo ${n}` };
-});
+const NUMBERS = Array.from({ length: 29 }, (_, i) => i + 2); // 2..30
+const start = NUMBERS.indexOf(START_AT);
+const photos = [...NUMBERS.slice(start), ...NUMBERS.slice(0, start)].map((n) => ({
+  src: `photo-strip/photo-${String(n).padStart(2, "0")}.jpg`,
+  alt: `Photo ${n}`,
+}));
 
 export const PhotoStrip = () => (
   <section id="photos" className="photo-strip">
