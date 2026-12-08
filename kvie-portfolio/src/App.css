@@ -1007,3 +1007,6 @@ section, h1[id] { scroll-margin-top: 4rem; }
 
 /* Nav "About" link: land with the profile photo just under the nav bar */
 #about { scroll-margin-top: -10rem; }
+
+/* Nav "Side projects" link: heading lands just under the nav bar */
+#side-projects { scroll-margin-top: -1rem; }

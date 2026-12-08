@@ -3,7 +3,6 @@ const links = [
   { href: "#projects", label: "Projects" },
   { href: "#twenties", label: "My 20s" },
   { href: "#side-projects", label: "Side projects" },
-  { href: "#photos", label: "Photos" },
 ];
 
 export const Nav = () => (

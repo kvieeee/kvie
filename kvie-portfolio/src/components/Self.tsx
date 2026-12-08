@@ -5,8 +5,8 @@ export const Self = () => {
   return (
     <motion.div
       id="kvie"
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0 }}
+      whileInView={{ opacity: 1 }}
       transition={{ duration: 0.6 }}
       viewport={{ amount: 0.5 }}
     >
