@@ -1,6 +1,16 @@
 import { FaLinkedin, FaInstagram, FaGithub } from "react-icons/fa";
 import { motion } from "framer-motion";
 
+const skills = [
+  "React",
+  "TypeScript",
+  "JavaScript",
+  "HTML & CSS",
+  "AWS",
+  "Cloud & DevOps",
+  "Databases",
+];
+
 export const About = () => {
   return (
     <motion.div
@@ -13,7 +23,7 @@ export const About = () => {
       <div className="about-container">
         {/* Top Centered Section */}
         <div className="center-section">
-          <img src="kvie-profile6.jpg" alt="Kvie" className="kvie-profile" />
+          <img src="kvie-profile7.jpg" alt="Kvie" className="kvie-profile" />
           <section className="about-text">
             <h1>KVIE NGUYEN</h1>
             <p>I build, break, and learn - usually in that order.</p>
@@ -101,6 +111,15 @@ export const About = () => {
           </section>
 
          
+        </div>
+
+        <div className="skills">
+          <h3>Things I work with</h3>
+          <ul className="skills-list">
+            {skills.map((skill) => (
+              <li key={skill}>{skill}</li>
+            ))}
+          </ul>
         </div>
       </div>
     </motion.div>

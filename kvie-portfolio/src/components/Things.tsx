@@ -110,7 +110,7 @@ export const Things = () => {
       transition={{ duration: 0.6 }}
       viewport={{ once: true }}
     >
-      <h1 className="built-heading">Built from my projects</h1>
+      <h1 id="projects" className="built-heading">Built from my projects</h1>
       <p>
       Throughout my journey at Xero, I rotated through 4 teams with 4 different tech stacks, and plenty of learning along the way. <br /> It gave me a hands-on look at different tools, team dynamics, and the ability to stay adaptable in fast-paced environments.      </p>
       <div className="card-grid">
@@ -119,7 +119,7 @@ export const Things = () => {
         ))}
       </div>
 
-      <h1 className="built-heading" style={{ marginTop: "4rem" }}>Built from my 20s</h1>
+      <h1 id="twenties" className="built-heading" style={{ marginTop: "4rem" }}>Built from my 20s</h1>
       <p>
         Ten years from now, I’ll be 32 - and hopefully I can look back and be
         proud of what I did in my 20s. <br /> From traveling solo to chasing

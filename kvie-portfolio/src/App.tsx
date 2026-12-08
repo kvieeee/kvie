@@ -1,25 +1,15 @@
-import { useEffect, useState } from "react";
-import inspires from "./data/inspire";
 import "./App.css";
 import { Self } from "./components/Self";
 import { About } from "./components/About";
 import { Things } from "./components/Things";
-import { SoshiCorner } from "./components/SoshiCorner";
+import { SideProjects } from "./components/SideProjects";
+import { PhotoStrip } from "./components/PhotoStrip";
+import { Nav } from "./components/Nav";
 
 const App: React.FC = () => {
-  const [inspireIndex, setInspireIndex] = useState<number>(0);
-
-  useEffect(() => {
-    const randomIndex = Math.floor(Math.random() * inspires.length);
-    setInspireIndex(randomIndex);
-  }, []);
-
-  const handleNewInspire = () => {
-    const randomIndex = Math.floor(Math.random() * inspires.length);
-    setInspireIndex(randomIndex);
-  };
-
   return (
+    <>
+    <Nav />
     <div className="container">
       <section id="kvie">
         <Self />
@@ -30,13 +20,14 @@ const App: React.FC = () => {
       <section id="things">
         <Things />
       </section>
-      <div className="footer-content">
-        <SoshiCorner inspireIndex={inspireIndex} onNewInspire={handleNewInspire} />
-      </div>
+      <SideProjects />
+      <PhotoStrip />
       <footer className="footer-section">
-        <div>© kvie, July 2025.</div>
+        <div>© Kvie Nguyen, 2026.</div>
+        <a href="#kvie" className="back-to-top">↑ Back to top</a>
       </footer>
     </div>
+    </>
   );
 };
 
