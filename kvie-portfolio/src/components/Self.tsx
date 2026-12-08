@@ -10,7 +10,7 @@ export const Self = () => {
       transition={{ duration: 0.6 }}
       viewport={{ amount: 0.5 }}
     >
-      <img src="/kvie-logo.png" alt="Kvie Logo" className="kvie-logo" />
+      <img src="kvie-logo.png" alt="Kvie Logo" className="kvie-logo" />
       <div className="kvie-info">
         <p className="kvie-text">
           a dream you dream alone is only a dream, <br /> a dream you dream together is reality.

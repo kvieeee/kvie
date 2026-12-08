@@ -13,7 +13,7 @@ export const About = () => {
       <div className="about-container">
         {/* Top Centered Section */}
         <div className="center-section">
-          <img src="/kvie-profile4.jpg" alt="Kvie" className="kvie-profile" />
+          <img src="kvie-profile4.jpg" alt="Kvie" className="kvie-profile" />
           <section className="about-text">
             <h1>KVIE NGUYEN</h1>
             <p>I build, break, and learn — usually in that order.</p>
@@ -31,7 +31,7 @@ export const About = () => {
         <div className="about-grid">
           <section className="experience">
             {/* <h1>Experience</h1> */}
-            <img src="/experience1.png" alt="Experience" className="things-logo" />
+            <img src="experience1.png" alt="Experience" className="things-logo" />
             <div className="entry">
               <h3 className="entry-title">Associate Software Engineer</h3>
               <p className="entry-org">Xero Accounting Software, Wellington (HQ)</p>
@@ -51,7 +51,7 @@ export const About = () => {
 
           <section className="education">
             {/* <h1>Education</h1> */}
-            <img src="/education1.png" alt="Education" className="things-logo" />
+            <img src="education1.png" alt="Education" className="things-logo" />
 
             <div className="entry">
               <h3>Bachelor of Software Engineering with Honours, BE(Hons) - Third Year</h3>
@@ -71,7 +71,7 @@ export const About = () => {
           </section>
           <section className="achievement">
             {/* <h1>Achievements</h1> */}
-            <img src="/achievement1.png" alt="Achievement" className="things-logo" />
+            <img src="achievement1.png" alt="Achievement" className="things-logo" />
             <div className="entry">
               <h3>AWS Certified Developer - Associate</h3>
               <p className="entry-org">Amazon Web Services (AWS)</p>
