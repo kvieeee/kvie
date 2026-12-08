@@ -31,7 +31,7 @@ const builtItems = [
 const loveItems = [
   {
     title: "Vietnam 🇻🇳",
-    image: "Vietnam5.jpg",
+    image: "Vietnam3.jpg",
     description:
       "I had a great time in Vietnam, trying new foods and immersing myself in the culture. I can't wait to go back!",
   },

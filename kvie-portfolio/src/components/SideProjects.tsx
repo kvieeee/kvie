@@ -3,10 +3,10 @@ import { motion } from "framer-motion";
 const projects = [
   {
     title: "PocketPop",
-    image: "side-projects/pocketpop.png",
+    image: "side-projects/pocketpop-trip.png",
     link: "https://kvieeee.github.io/PocketPop/",
     description:
-      "I was getting bored of planning trips in Notion, so I made PocketPop. It holds every flight, hotel and place for my five upcoming trips, and shows me how much I'm spending.",
+      "I was getting bored of Notion, so I made PocketPop. It holds every flight, hotel and place for my upcoming trips and shows me how much I'm spending.",
   },
 ];
 
@@ -32,9 +32,9 @@ export const SideProjects = () => (
         >
           <img src={p.image} alt={`${p.title} screenshot`} loading="lazy" />
           <div className="side-project-text">
-            <h3>{p.title}</h3>
+            <h2 className="side-project-title">{p.title}</h2>
             <p>{p.description}</p>
-            <span className="side-project-link">Open PocketPop →</span>
+            <span className="side-project-link">Check out PocketPop →</span>
           </div>
         </a>
       ))}

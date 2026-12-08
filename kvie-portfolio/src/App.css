@@ -978,12 +978,18 @@ section, h1[id] { scroll-margin-top: 4rem; }
 }
 .side-project:hover { transform: scale(1.02); color: #fff; }
 .side-project img {
-  width: 220px;
+  width: 300px;
   flex: none;
   border-radius: 12px;
   background: #fff;
 }
-.side-project-text h3 { margin: 0 0 0.5rem; }
+.side-project-title {
+  font-family: var(--heading-font);
+  font-weight: 800;
+  font-size: clamp(2rem, 4.5vw, 2.8rem);
+  line-height: 1.1;
+  margin: 0 0 0.75rem;
+}
 .side-project-text p { margin: 0 0 1rem; }
 .side-project-link { font-weight: 600; text-decoration: underline; }
 @media (max-width: 640px) {
